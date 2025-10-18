@@ -1,0 +1,43 @@
+.footer { 
+    background-color: rgba(26, 31, 54, 0.9); 
+    padding: 4rem 0 3rem; 
+    border-top: 1px solid rgba(215,215,168,0.06); 
+}
+
+.footer-col h3 { 
+    font-family:'Playfair Display',serif; 
+    color: var(--arcane-gold); 
+    margin-bottom: 1rem; 
+    font-size:1.05rem; 
+}
+
+.footer-desc { 
+    color: rgba(234,234,234,0.8); 
+    margin-bottom:1rem; 
+}
+
+.footer-link a { 
+    color: rgba(234,234,234,0.78); 
+    text-decoration:none; 
+}
+
+.footer-link a:hover { 
+    color: var(--arcane-gold); 
+}
+
+.social-links { 
+    display:flex; 
+    gap:0.8rem; 
+    margin-top:0.6rem; 
+}
+
+.social-link { 
+    width:36px; 
+    height:36px; 
+    display:flex; 
+    align-items:center; 
+    justify-content:center; 
+    background: rgba(45,49,66,0.5); 
+    border-radius:8px; 
+    color:var(--arcane-light); 
+}

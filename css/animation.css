@@ -1,0 +1,26 @@
+@keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+.animate-on-load { 
+    opacity: 0; 
+    animation: fadeUp 0.9s ease forwards; 
+}
+
+.animate-on-load.delay-0 { 
+    animation-delay: 0.15s; 
+}
+
+.animate-on-load.delay-1 { 
+    animation-delay: 0.35s; 
+}
+
+.animate-on-load.delay-2 { 
+    animation-delay: 0.55s; 
+}
+
+.animate-on-load.delay-3 { 
+    animation-delay: 0.75s; 
+}
+
+.animate-on-load.delay-4 { 
+    animation-delay: 0.95s; 
+}

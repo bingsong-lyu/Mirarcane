@@ -1,0 +1,21 @@
+.container { 
+  position: relative; 
+  z-index: 10; 
+}
+
+.grid-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 2rem;
+  align-items: stretch;
+}
+.grid-footer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+@media (max-width: 768px) {
+  section { padding: 2.5rem 0; }
+  .grid-features { gap: 1rem; }
+}
